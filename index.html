@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShippingRules</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <form>
+        <h2>Shipping Rules</h2>
+
+        <label>Weight (kg):</label>
+        <input type="number" id="weight" placeholder="Enter weight">
+
+        <label>Is international?</label>
+        <select id="isInternational">
+            <option value="false">No</option>
+            <option value="true">Yes</option>
+        </select>
+
+        <label>Is urgent?</label>
+        <select id="isUrgent">
+            <option value="false">No</option>
+            <option value="true">Yes</option>
+        </select>
+
+        <button type="button" onclick="shippingRules()">Calculate</button>
+
+        <p id="result" class="box">
+        <p id="type"></p>
+        <p id="cost"></p>
+        <p id="price"></p>
+        </p>
+    </form>
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
